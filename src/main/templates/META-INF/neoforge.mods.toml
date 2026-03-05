@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="@Javiluli"
+logoFile="assets/${mod_id}/icon.png"
+description='''
+A powerful enhancement for Beacons that scales their effectiveness based on the pyramid's materials.
+
+Features:
+- Dynamic Range Scaling: Using Gold, Diamond, Emerald, or Netherite blocks increases the beacon's reach beyond the standard limits.
+- Visual Area Preview: A new button in the Beacon GUI allows you to toggle a 3D visualization of the effect's range.
+- Vanilla Friendly: Keeps the core mechanics of Minecraft while rewarding players for using rarer materials.
+
+Material Bonuses (per level):
+- Gold: +5 blocks
+- Emerald: +10 blocks
+- Diamond: +15 blocks
+- Netherite: +20 blocks
+'''
+
+[[mixins]]
+config="beaconmaterialscaling.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
